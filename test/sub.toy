@@ -1,0 +1,8 @@
+# RUN: toyppc %s -emit=mlir 2>&1 | FileCheck %s
+
+def main() {
+    var a = 5.0 - 3.0;
+}
+
+# CHECK: toypp.func @main
+# CHECK: toypp.sub
